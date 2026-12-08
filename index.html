@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YSM — Portfolio</title>
+    <meta
+      name="description"
+      content="형태보다 경험을 설계하는 개인 포트폴리오. 선택된 작업과 연락 폼."
+    />
+    <meta name="theme-color" content="#f6f3ee" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#work">본문으로 건너뛰기</a>
+
+    <header class="header" id="header">
+      <div class="wrap header-bar">
+        <a class="logo" href="#top" aria-label="Do it! 홈">Do it!</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="sr-only">메뉴</span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="주요">
+          <a href="#work">작업</a>
+          <a href="#about">소개</a>
+          <a href="#contact">연락</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <figure class="hero-media">
+          <img
+            src="assets/hero.jpg"
+            alt="아침 빛이 드는 작업실. 나무 책상 위에 노트북과 도자기 컵이 놓여 있다."
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+          <figcaption>Morning studio</figcaption>
+        </figure>
+        <div class="wrap hero-copy">
+          <p class="eyebrow">Product Design · Frontend</p>
+          <h1>형태보다<br />경험을 설계합니다</h1>
+          <p class="lead">
+            화면의 구조, 글의 결, 손끝이 닿는 순간까지.<br />
+            브랜드가 가진 온도를 인터페이스로 옮깁니다.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-fill" href="#work">작업 보기</a>
+            <a class="btn btn-ghost" href="#contact">연락하기</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="wrap about-grid reveal">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2>군더더기 없이,<br />분명하게.</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              브랜드가 말하려는 것을 먼저 듣고, 그 말이 화면에서 끊기지 않게
+              정리합니다. 정보 구조, 타이포그래피, 인터랙션을 한 흐름으로
+              맞춥니다.
+            </p>
+            <ul class="facts">
+              <li>
+                <span>역할</span>
+                프로덕트 디자인, 프론트엔드
+              </li>
+              <li>
+                <span>작업</span>
+                웹, 모바일, 브랜드 사이트
+              </li>
+              <li>
+                <span>관심</span>
+                타이포그래피, 여백, 인터랙션
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="work" id="work">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="eyebrow">Selected work</p>
+            <h2>최근 작업</h2>
+          </header>
+          <div class="cards">
+            <article class="card reveal">
+              <div class="card-media">
+                <img
+                  src="assets/project-atlas.jpg"
+                  alt="인디고 잉크와 겹쳐진 종이, 놋쇠 자가 놓인 정물."
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">
+                  <span>01</span>
+                  <span>Product</span>
+                  <span>2026</span>
+                </p>
+                <h3>Atlas</h3>
+                <p>
+                  지도 위에 남긴 여행을 카드로 정리하는 기록 앱. 경로보다 장면이
+                  먼저 보이도록 정보 구조를 바꿨습니다.
+                </p>
+                <button class="text-btn" type="button" data-inquiry="Atlas">
+                  이 작업으로 문의
+                </button>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-media">
+                <img
+                  src="assets/project-lumen.jpg"
+                  alt="따뜻한 빛을 받아 빛나는 유리 그릇 정물."
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">
+                  <span>02</span>
+                  <span>Commerce</span>
+                  <span>2025</span>
+                </p>
+                <h3>Lumen</h3>
+                <p>
+                  조명의 색온도를 고르며 사는 커머스. 스펙 표 대신 빛이 공간에
+                  닿는 느낌을 먼저 보여 줍니다.
+                </p>
+                <button class="text-btn" type="button" data-inquiry="Lumen">
+                  이 작업으로 문의
+                </button>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-media">
+                <img
+                  src="assets/project-north.jpg"
+                  alt="어두운 리넨 위의 녹색 도자기 그릇과 올리브 가지."
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-body">
+                <p class="card-meta">
+                  <span>03</span>
+                  <span>Editorial</span>
+                  <span>2025</span>
+                </p>
+                <h3>North</h3>
+                <p>
+                  긴 글을 위한 독립 매거진 웹. 읽기 폭, 제목의 무게, 이미지
+                  간격을 잡지의 호흡에 맞췄습니다.
+                </p>
+                <button class="text-btn" type="button" data-inquiry="North">
+                  이 작업으로 문의
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="wrap contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">Contact</p>
+            <h2>다음 작업을<br />이야기해 주세요</h2>
+            <p>
+              진행 중인 프로젝트나 협업 제안을 남겨 주세요. 이름, 이메일, 그리고
+              나누고 싶은 내용을 적으면 됩니다.
+            </p>
+          </div>
+
+          <div class="form-panel">
+            <form id="contact-form" novalidate>
+              <div class="field">
+                <label for="name">이름</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="고경희"
+                />
+                <p class="field-error" id="name-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="email">이메일</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  inputmode="email"
+                  placeholder="hello@example.com"
+                />
+                <p class="field-error" id="email-error" hidden></p>
+              </div>
+              <div class="field">
+                <label for="message">메시지</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  maxlength="1000"
+                  placeholder="어떤 작업을 함께하고 싶은지 적어 주세요."
+                ></textarea>
+                <p class="field-error" id="message-error" hidden></p>
+              </div>
+              <button class="btn btn-fill submit" type="submit">보내기</button>
+              <p class="form-note">
+                데모 폼입니다. 입력한 내용은 서버로 전송되지 않습니다.
+              </p>
+            </form>
+
+            <div class="form-success" role="status" hidden>
+              <p class="eyebrow">Sent</p>
+              <h3>메시지를 확인했습니다</h3>
+              <p class="success-body"></p>
+              <button class="btn btn-ghost" type="button" id="reset-form">
+                다시 작성
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-row">
+        <a class="logo" href="#top">Do it!</a>
+        <p>© 2026 YSM</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
